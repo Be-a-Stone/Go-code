@@ -18,7 +18,19 @@ func average(nums ...float64) float64 {
 	return end
 }
 
+func countPass(scores ...int) int {
+	sum := 0
+	for _, v := range scores {
+		if v < 60 {
+			sum++
+		}
+	}
+	return sum
+}
+
 func main() {
 	end := average(1, 2, 3, 4, 4)
-	fmt.Print(end)
+	fmt.Println(end)
+	sum := countPass(1, 2, 3, 4, 4)
+	fmt.Print(sum)
 }
