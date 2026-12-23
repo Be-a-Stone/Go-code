@@ -1,0 +1,3 @@
+module func_range
+
+go 1.27.3
