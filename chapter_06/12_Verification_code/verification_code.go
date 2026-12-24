@@ -18,18 +18,6 @@ func getCode(n int) string {
 }
 
 // 用于把验证码中的小写字母都转换成大写的函数
-// func verifyCode(code string) string {
-// 	newCode := ""
-// 	for _, v := range code {
-// 		if v <= 122 && v >= 97 {
-// 			newCode += string(v - 32)
-// 		} else {
-// 			newCode += string(v)
-// 		}
-// 	}
-// 	return newCode
-// }
-
 func checkCode(input, code string) bool {
 	return strings.EqualFold(input, code)
 }
@@ -39,7 +27,6 @@ func main() {
 	fmt.Println("验证码", code)
 	fmt.Print("请输入：")
 
-	
 	var myCode string
 	fmt.Scan(&myCode)
 	end := checkCode(myCode, code)
